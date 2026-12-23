@@ -1,0 +1,5 @@
+interface:
+  display_name: "Case Competition Strategist"
+  short_description: "Solve, verify, model, and defend business case competitions with rubric-aligned rigor."
+policy:
+  allow_implicit_invocation: true

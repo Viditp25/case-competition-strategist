@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+Thumbs.db
+benchmark/raw_outputs/
+*.env
+.venv/

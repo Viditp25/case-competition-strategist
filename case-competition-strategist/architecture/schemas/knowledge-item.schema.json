@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://case-competition-strategist.local/schemas/knowledge-item.schema.json",
+  "title": "Provenance-labelled knowledge item",
+  "type": "object",
+  "required": ["knowledge_id", "claim", "category", "source_id", "publisher", "publication_date", "cutoff_status", "reliability", "limitations"],
+  "properties": {
+    "knowledge_id": {"type": "string"},
+    "claim": {"type": "string", "minLength": 1},
+    "category": {"type": "string"},
+    "source_id": {"type": "string"},
+    "publisher": {"type": "string"},
+    "publication_date": {"type": ["string", "null"]},
+    "applicable_period": {"type": ["string", "null"]},
+    "geography": {"type": ["string", "null"]},
+    "cutoff_status": {"enum": ["eligible", "post_cutoff", "date_unverified", "not_applicable"]},
+    "reliability": {"enum": ["primary", "high_quality_secondary", "limited", "self_reported", "unknown"]},
+    "confidence": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "limitations": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

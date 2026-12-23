@@ -1,0 +1,5 @@
+replication_id,case_id,skill_version,arm,status,context_isolated,model_version,run_date,output_file,notes
+CCB-01-P1-R2-V010,CCB-01,0.10.0,A,NOT_RUN,,,,,Await genuinely fresh isolated baseline context; observational candidate is not counted
+CCB-01-P1-R2-V010,CCB-01,0.10.0,B,NOT_RUN,,,,,Await genuinely fresh isolated skill context; observational candidate is not counted
+CCB-01-P1-R2-V010,CCB-01,0.10.0,C,NOT_RUN,,,,,Await genuinely fresh isolated research context; observational candidate is not counted
+CCB-01-P1-R2-V010,CCB-01,0.10.0,C_REVIEWER,NOT_RUN,,,,,Await separate fresh reviewer context; internal self-review is not counted

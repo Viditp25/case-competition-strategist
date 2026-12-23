@@ -1,0 +1,5 @@
+replication_id,case_id,arm,session_id,run_status,model_provider,model_name,model_version,run_datetime,settings,primary_word_budget,primary_word_count,elapsed_minutes,browsing_enabled,input_manifest_verified,contamination_flag,output_file,notes
+CCB-01-P1-R1,CCB-01,A,NOT_RECORDED,NOT_RUN,,,,,,,,,false,NOT_VERIFIED,false,,
+CCB-01-P1-R1,CCB-01,B,NOT_RECORDED,NOT_RUN,,,,,,,,,false,NOT_VERIFIED,false,,
+CCB-01-P1-R1,CCB-01,C,NOT_RECORDED,NOT_RUN,,,,,,,,,true,NOT_VERIFIED,false,,
+CCB-01-P1-R1,CCB-01,C_REVIEWER,NOT_RECORDED,NOT_RUN,,,,,,,,,true,NOT_VERIFIED,false,,

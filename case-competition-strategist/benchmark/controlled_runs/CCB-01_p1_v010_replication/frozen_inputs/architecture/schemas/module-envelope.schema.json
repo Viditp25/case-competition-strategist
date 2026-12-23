@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://case-competition-strategist.local/schemas/module-envelope.schema.json",
+  "title": "Shared module exchange envelope",
+  "type": "object",
+  "required": ["schema_version", "project_version", "case_id", "case_cutoff", "input_refs", "provenance", "uncertainties"],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0"},
+    "project_version": {"type": "string"},
+    "case_id": {"type": "string", "minLength": 1},
+    "case_cutoff": {"type": ["string", "null"]},
+    "input_refs": {"type": "array", "items": {"type": "string"}},
+    "provenance": {"type": "array", "items": {"type": "object", "required": ["source_id", "source_class"], "properties": {"source_id": {"type": "string"}, "source_class": {"type": "string"}, "publication_date": {"type": ["string", "null"]}}}},
+    "uncertainties": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

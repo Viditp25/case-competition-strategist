@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://case-competition-strategist.local/schemas/intelligence-pattern.schema.json",
+  "title": "Evidence-weighted historical pattern",
+  "type": "object",
+  "required": ["pattern_id", "statement", "source_cases", "evidence_count", "counterexamples", "scope", "confidence", "biases", "transfer_conditions", "status"],
+  "properties": {
+    "pattern_id": {"type": "string"},
+    "statement": {"type": "string", "minLength": 1},
+    "source_cases": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "evidence_count": {"type": "integer", "minimum": 1},
+    "counterexamples": {"type": "array", "items": {"type": "string"}},
+    "scope": {"type": "array", "items": {"type": "string"}},
+    "confidence": {"enum": ["low", "moderate", "high"]},
+    "biases": {"type": "array", "items": {"type": "string"}},
+    "transfer_conditions": {"type": "array", "items": {"type": "string"}},
+    "review_date": {"type": ["string", "null"]},
+    "status": {"enum": ["candidate", "tested", "rejected", "retired"]}
+  },
+  "additionalProperties": false
+}

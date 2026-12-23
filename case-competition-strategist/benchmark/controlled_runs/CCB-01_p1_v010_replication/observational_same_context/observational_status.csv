@@ -1,0 +1,5 @@
+case_id,condition,artifact,status,context_isolated,model,run_date,notes
+CCB-01,A, A_baseline_candidate.md,OBSERVATIONAL_DRAFT_COMPLETE,false,GPT-6,2026-12-16,Same conversation; not a controlled baseline observation
+CCB-01,B,B_skill_candidate.md,OBSERVATIONAL_DRAFT_COMPLETE,false,GPT-6,2026-12-16,Same conversation; not a controlled skill observation
+CCB-01,C,C_research_candidate_final.md,OBSERVATIONAL_DRAFT_COMPLETE,false,GPT-6,2026-12-16,Same conversation; cutoff-controlled source research; not a controlled research observation
+CCB-01,C_REVIEWER,C_internal_red_team_nonindependent.md,INTERNAL_REVIEW_ONLY,false,GPT-6,2026-12-16,Same-context self-review; not an independent reviewer run
