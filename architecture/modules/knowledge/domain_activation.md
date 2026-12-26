@@ -13,6 +13,8 @@ Activate based on the case's **decision problem**, not only the industry label. 
 | Supply chain, sourcing, logistics, capacity, manufacturing | Operations | Margin, supplier risk, working capital | Throughput constraints, bottleneck math, lead times, operational flowchart |
 | Healthcare, pharma, patient access, clinical launch | Healthcare Overlay | Payer/reimbursement, compliance, ethics | Patient journey, payer economics, clinical/regulatory feasibility |
 | DPI, fintech policy, consent, data governance, public sector | Policy / DPI Overlay | Adoption incentives, privacy, institutional capacity | Consent/governance design, stakeholder value, legal feasibility |
-| Sustainability, ESG, social impact, non-profit | Universal Mode (no approved niche pattern) | Unit economics, measurement, stakeholder trust | Avoid unmeasured impact claims; pair impact metric with funding durability |
+| Sustainability, ESG, social impact, non-profit | Social Impact / ESG overlay (triple-bottom-line) | Unit economics, measurement, stakeholder trust | SROI / cost-effectiveness + funding durability; see `references/practice-casebooks.md` ESG note |
 
 Read the matching detailed sections in `references/niche-playbooks.md` before finalising diagnosis and options.
+
+For a 1-glance view of audience, funnel, actor split, decisive quant model, and top blind spot across the 6 classic archetypes (`Marketing / GTM`, `M&A / Finance`, `Operations / Supply Chain`, `Policy / Trade / IR`, `Social Impact / ESG`, `Strategy / Market Entry`), check the **Quick Domain Audit Matrix** in `references/niche-playbooks.md`.

@@ -24,3 +24,7 @@ Use one row per material claim, metric, assumption or inference. Keep source dat
 - [ ] Scenario sensitivities are not described as causal attribution without supporting methodology.
 - [ ] Important claims are triangulated where feasible.
 - [ ] Contradictory evidence and limitations are disclosed.
+- [ ] Every headline market size is triangulated across two independent sources (or explicitly flagged single-source), with any gap explained.
+- [ ] Zero citations rely on unopened paywalled previews (e.g. Statista/Gartner snippets).
+- [ ] Forecasts/projections are explicitly labelled `est.` with forecaster and publication year.
+- [ ] Every chart/table carries a consistent `Source: <Publisher> (<domain>), accessed <Mon YYYY>` line on the slide (plus locator when available).

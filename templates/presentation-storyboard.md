@@ -27,6 +27,10 @@ Adapt to the required format and slide limit. This is a planning structure, not 
 - [ ] Density matches format (self-explanatory visuals for submission-only; progressive reveal for live pitch).
 - [ ] Final slide states the decision or support requested.
 - [ ] Storyboard respects the actual competition's format, slide count and appendix rules.
+- [ ] Outline-only test passed: reading only the action titles top to bottom tells a complete, connected story.
+- [ ] Eliminated alternatives shown transparently on an Impact vs. Feasibility 2×2 matrix (Quadrant Rule) where space allows.
+- [ ] Double synthesis verified: Conclusion / wrap-up (`RRRN`) introduces zero new facts or numbers.
+- [ ] Pass/fail polish sweep passed: zero `TODO`, `TBD`, `Lorem`, or unreplaced placeholders anywhere in the deck.
 
 ## 30-second layman comprehension check
 - Can a non-MBA / non-specialist judge grasp **what you recommend, why it works, and how it makes/saves value** within 30 seconds of viewing the Executive Summary or opening slide? (Pass / Revise)

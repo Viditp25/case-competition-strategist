@@ -1,5 +1,41 @@
 # Changelog
 
+## 0.16.0 — Executable polish, citation & action-title audits (26 December 2026)
+
+- Upgraded `scripts/reconcile_deliverable.py` (stdlib-only, backward-compatible) to turn key rubric rules into **executable checks**: placeholder detection (`TODO`, `TBD`, `Lorem Ipsum`, `[Insert ...]`, `[XX]`), `Source: <Publisher> (<domain>), accessed <Mon YYYY>` format checking, automatic action-title + number scoring on `## Slide` / `## N.` headings, `--forbidden-terms` copy-paste residue scanning, and `--strict-polish` exit-1 gating.
+- Updated `architecture/modules/knowledge/domain_activation.md` to route Sustainability/ESG cases to the triple-bottom-line overlay and cross-link the 6-domain audit matrix in `references/niche-playbooks.md`.
+- Updated `SKILL.md` (still 80 lines), `VERSION`, `README.md`, `tests/test_package.py` (now runs an end-to-end functional test on `reconcile_deliverable.py` — 13/13 OK), and regenerated `MANIFEST.sha256`.
+- Note: No controlled A/B/C model runs have been executed yet (`run_status.csv` remains `NOT_RUN`). No empirical performance claim is made.
+
+## 0.15.0 — Red-team rubric, slide archetypes & 6-domain audit matrix (26 December 2026)
+
+- Added `references/red-team-rubric.md`: 3-phase deck audit distilled cleanly from the uploaded `case-competition-deck.skill` critique framework (case-agnostic pass/fail gates including copy-paste template residue checks, 7 scored quality dimensions including the 20-point action-title + quantification audit, top 3–5 prioritized feedback format, and *"What NOT to Critique"* guardrails). Removed hardcoded 100-slide cap and "default to contrarian" mandates.
+- Added `references/slide-archetypes.md`: compact 15-layout quick-picker (Hook, Exec Summary, Persistent Nav, Two-Chart Workhorse, MECE Filter, Eliminated Solutions 2×2, Symmetric Grid, Three-Scenario Projection, Sensitivity Matrix, Moneyshot Climax, Cost/Uplift Decomposition, Roadmap, Section-Closer, `RRRN` Close, Appendix TOC).
+- Added **Quick Domain Audit Matrix (6 Core Case Types)** to `references/niche-playbooks.md` covering `Marketing / GTM`, `M&A / Finance`, `Operations / Supply Chain`, `Policy / Trade / IR`, `Social Impact / ESG`, and `Strategy / Market Entry`.
+- Updated `SKILL.md` (still 80 lines), `competition_delivery_playbook.md`, `VERSION`, `README.md`, `tests/test_package.py`, and regenerated `MANIFEST.sha256`.
+- Note: No controlled A/B/C model runs have been executed yet (`run_status.csv` remains `NOT_RUN`). No empirical performance claim is made.
+
+## 0.14.0 — Deck craft, tool stack, practice casebook & guesstimate library release (26 December 2026)
+
+*Consolidates approved v0.13.0 and v0.14.0 upgrades directly into `0.14.0`.*
+
+- Added `references/practice-casebooks.md` linking 4 read-only shared Google Drive prep folders (**Postgrad**: 28 PDFs, **Undergrad**: 11 PDFs, **International Casebooks**: 37 PDFs, **Guesstimate Books**: `RCS GUESSTIMATE BOOK.pdf`) plus Unstop, Dare2Compete Archives, B-school events, company challenge repos, and HBR/IIMA Case Centre notes. Explicitly marks all items as **prep only** (never live-case evidence, zero copyrighted PDFs bundled in this MIT repo), notes duplicate/Studocu flags, and distills 5 original non-copyrighted methods: tailored 5-step issue-tree check (*MIT Sloan 2015*-inspired), ideation toolkit (De Bono's Six Hats, Reverse Brainstorming, SCAMPER; *180DC DDUC*-inspired), `RRRN` wrap-up (*Yale 2013*-inspired), industry one-pager orientation checklist (*IIMA/IIMB ICON/DTU*-inspired), and triple-bottom-line/ESG overlay (*NTU Sustainability*-inspired).
+- Upgraded `references/tools-and-data.md` with: fixed `Source: <Publisher> (<domain>), accessed <Mon YYYY>` citation format, PDF-first & `"initiating coverage report" [company] pdf` search hacks, Google Scholar scope caveat, free consulting insight hubs (`Deloitte`, `BCG`, `McKinsey`, `EY`, `PwC`, `Bain`), and capability-aware optional AI/visual tool stack (**Elicit AI**, **NotebookLM**, **Napkin AI**, **Flourish**, **Flaticon**, and the **Quadrant Rule**).
+- Added Candidate patterns `WP-23` (outline-only storyboard flow & public Eliminated Solutions matrix), `WP-24` (foreshadowing, symmetric comparison, double synthesis, moneyshot metric, `RRRN`), and `WP-25` (PDF-first, Initiating Coverage & industry one-pager orientation) to `architecture/modules/intelligence/winner_patterns.md`.
+- Appended `v0.14.0 Deck Craft, Ideation & Research Addendum` to `architecture/modules/reasoning/case_solving_playbook.md`, added Section 12 (**Single-Slide Mode**, Quadrant Rule, polish sweep, `PRACTICE` directory) to `architecture/modules/execution/competition_delivery_playbook.md`, and updated `SKILL.md` (still ≤130 lines), `templates/evidence-ledger.md`, and `templates/presentation-storyboard.md`.
+- Updated `VERSION`, `README.md`, `tests/test_package.py` (with `v0.14.0` assertions), and regenerated `MANIFEST.sha256`.
+- Note: No controlled A/B/C model runs have been executed yet (`run_status.csv` remains `NOT_RUN`). No empirical performance claim is made.
+
+## 0.12.0 — Open research library, scoping & citation hygiene release (25 December 2026)
+
+- Added free, open official India and macro starter sources (`MOSPI`, `RBI`, `NITI Aayog`, `World Bank Open Data`, `IBEF Research`, `Invest India`) and consulting PoV sources (`McKinsey Insights`, `BCG`, `Bain`) to `references/tools-and-data.md`, alongside policy primary-document rules, triangulation-gap rules (`IBEF` vs. `Invest India`), unopened paywall rules (`Statista`/`Gartner`), forecast labeling (`est.` + forecaster), and fixed on-slide citation formatting (`Source: <Publisher>, <Year>`).
+- Added `SM-01` (Evidence Level 3, organiser/180DC KMC-corroborated public briefing and open Research Library `https://shivam-research-library.vercel.app/`) to `references/winner-research-register.md` with explicit limitations: paid playbook NOT inspected or copied, Instagram (`@meet_.shivam`) NOT scraped, self-reported `"25+ wins"` excluded, possible ISB Policy Odyssey duplicate noted, and commercial bias noted.
+- Added Candidate patterns `WP-20` (Narrow-scope wedge), `WP-21` (Triangulate & explain the gap), and `WP-22` (Citation & primary-document hygiene) to `architecture/modules/intelligence/winner_patterns.md`.
+- Appended `v0.12.0 Evidence, Scoping & Citation Hygiene Addendum` to `architecture/modules/reasoning/case_solving_playbook.md` (Phases 1, 3, 8 & 10) and added 4 citation-hygiene checkboxes to `templates/evidence-ledger.md`.
+- Updated `README.md` to plain-English `v0.12.0` with HTML `<img>` badges, Mermaid workflow diagram, multi-tool install table, 3 copy-paste prompts (`AUTO`, `RED TEAM`, `PRACTICE`), honest `NOT_RUN` limitation note, and collapsible `<details>` developer section.
+- Updated `VERSION`, `tests/test_package.py` (with `v0.12.0` assertions for `MOSPI` and `SM-01`), and regenerated `MANIFEST.sha256`.
+- Note: No controlled A/B/C model runs have been executed yet (`run_status.csv` remains `NOT_RUN`). No empirical performance claim is made.
+
 ## 0.11.0 — Codex runtime, helper scripts & Indian case-comp intelligence candidate release (22 December 2026)
 
 - Added `agents/openai.yaml` with Codex display metadata and `allow_implicit_invocation: true`.

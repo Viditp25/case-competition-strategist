@@ -319,3 +319,27 @@ Apply these checks alongside Phases 0–10 when relevant to the competition form
   - **30-Second Layman Comprehension Gate:** confirm a non-MBA/non-specialist reader can grasp *what is recommended, why it works, and how it creates value* within 30 seconds of reading the opening/Executive Summary.
   - **"Plumbed numbers" sanity check:** independently recalculate unit math (watch unit traps such as monthly × 12 vs. annual totals), and run `scripts/check_evidence_ledger.py` and `scripts/reconcile_deliverable.py`.
   - **6-point proofreading checklist:** (1) grammar, (2) typos, (3) box alignment & formatting, (4) source citations on every material claim, (5) end-to-end slide-to-slide story flow (zero disconnected slides), and (6) third-person / fresh-eyes review.
+
+
+## v0.12.0 Evidence, Scoping & Citation Hygiene Addendum (SM-01, Candidate Level 3)
+
+- **Phase 1 addition — Narrow-scope wedge:** When a brief is deliberately broad or open-ended, deliberately choose **one defensible slice** where your team can reach primary-source depth rather than surveying everything thinly. Justify why that slice is highest leverage.
+- **Phase 3 addition — Official data first & gap triangulation:** For India cases, pull free authoritative data first (**MOSPI, RBI, NITI Aayog, World Bank, IBEF Research**). For policy/regulatory cases, read the **actual treaties, Acts, or circulars** directly instead of blog summaries. For any headline market size, pull **two independent sources** and explain any gap between them.
+- **Phase 8 & 10 addition — 3 citation hygiene checks:** (1) Never cite a paywalled chart (`Statista`, `Gartner`, etc.) you could not open; (2) Label consulting/analyst forecasts explicitly as `est.` with publisher & year; (3) Put a consistent `Source: <Publisher>, <Year>` line under every chart and data table.
+## v0.14.0 Deck Craft, Ideation & Research Addendum
+
+Apply these lightweight checks alongside Phases 2–10 (sources: `references/tools-and-data.md`, `references/practice-casebooks.md`, and `WP-23`–`WP-25`; all remain **Candidate** pending controlled benchmark runs):
+
+- **Phase 2 addition — Tailored 5-step issue-tree guard:** Before applying a canned framework, restate the decision, pick the core value lever, branch into case-specific MECE drivers, prune low-impact branches early, and attach a testable hypothesis + data need to each surviving branch.
+- **Phase 3 addition — PDF-first, Initiating Coverage & Industry One-Pager:**
+  - Use `[topic] filetype:pdf` (or `"pdf"`) and `"initiating coverage report" [company] pdf` to pull primary white papers and brokerage deep dives instead of thin blog summaries. Reserve Google Scholar mainly for policy/econometric questions rather than fast-moving finance/pricing cases.
+  - Orient on unfamiliar sectors with a 1-page cheat sheet: **revenue drivers, cost drivers, customer segments, channels, KPIs, and regulatory/macro risks**.
+  - On sustainability-themed prompts, add a **triple-bottom-line / ESG overlay** (commercial viability + environmental impact + social/governance impact).
+- **Phase 5 addition — Ideation toolkit & public Eliminated Solutions matrix:** When teams anchor on generic answers, run a quick **De Bono's Six Hats**, **Reverse Brainstorming**, or **SCAMPER** pass. Show rejected alternatives visibly on an **Impact vs. Feasibility 2×2 matrix** (Quadrant Rule) so judges see why weak options were cut before Q&A begins.
+- **Phase 8 addition — Storyboard flow, rhetoric & wrap-up (`RRRN`):**
+  - **Outline-only storyboard test:** Read *only* the slide action titles top to bottom. If they do not tell a connected argument as bullet points, fix the logic before building visuals.
+  - **Foreshadowing & symmetric comparison:** Preview the structure up front, and compare competing options across identical rows/metrics so judges never hunt for missing cells.
+  - **Case-type moneyshot metric:** Anchor each archetype on its decisive number (e.g., unit contribution/payback for strategy, accretion/dilution or IRR/NPV for M&A/finance, throughput/cost-per-unit for ops, CAC/LTV or incrementality for marketing, net impact per dollar for social/policy).
+  - **Double synthesis:** Keep the Conclusion / Executive Wrap-Up strictly to **zero new facts**—synthesise proven insights using **`RRRN`** (**R**ecommendation, **R**easons, **R**isks, **N**ext steps).
+  - *Boundary note:* Do **not** blindly copy "default to contrarian" or "100-slide target" heuristics; obey the actual brief, evidence, and slide limit.
+- **Phase 10 addition — Pass/fail polish sweep:** Confirm zero leftover `TODO`, `TBD`, `Lorem`, bracketed placeholders, or mismatched `Source: <Publisher> (<domain>), accessed <Mon YYYY>` captions before freezing the final deck.

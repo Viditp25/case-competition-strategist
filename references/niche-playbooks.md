@@ -151,3 +151,15 @@ When `UNIVERSAL` is selected, conduct a compact pass across:
 7. Risk, resilience and sustainability/impact.
 
 Then identify the 2–4 dimensions that materially drive the decision. Do not force all seven into the final recommendation if some are immaterial.
+## Quick Domain Audit Matrix (6 Core Case Types, v0.15.0)
+
+*Distilled original synthesis of audience, analysis funnel, actor split, decisive quant model, and top blind spot across the six classic competition archetypes:*
+
+| Case type | Target audience | Context-to-gap funnel | Core actor split | Decisive quant model / moneyshot | Top blind spot to guard against |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Marketing / GTM** | CMO, brand & growth leads | Category shifts → channel evolution → unmet customer need | Brand • Customer segments (JTBD) • Direct/indirect competitors • Funnel journey | LTV/CAC, ROAS, funnel conversion uplift, incrementality | Creative campaign with zero unit economics or channel proof |
+| **M&A / Finance** | Board, CEO, CFO, deal committee | Market CAGR → disruption forces → capability gap | Acquirer • Target (parallel metrics) • Strategic-fit matrix | Comps multiples, DCF, football-field range, decomposed synergies/premium | Overpaying for unquantified "revenue synergies" |
+| **Operations / Supply Chain** | COO, VP Ops, plant/logistics heads | Demand volatility → value-chain leakage → bottleneck gap | Customers • Internal ops • Suppliers • Workforce | Throughput, OTIF, lead time, inventory turns, cost-per-unit bridge | Recommending automation without capacity or change-readiness checks |
+| **Policy / Trade / IR** | Ministries, regulators, policy boards | Historical & treaty context → domestic constraints → leverage point | Primary state • Counterpart • Allies • Opposing bloc • Domestic groups | Welfare / cost-benefit analysis, trade-flow sensitivity, compliance burden | Ignoring retaliation, political feasibility, or second-order effects |
+| **Social Impact / ESG** | Foundation, NGO, impact investors | Problem scale → failed past attempts → root-cause gap | Beneficiaries • Implementers • Funders • Government | Cost-effectiveness, SROI, Theory of Change + triple-bottom-line score | Treating impact as unmeasured goodwill without unintended-harm checks |
+| **Strategy / Market Entry** | CEO, strategy team, board | TAM/SAM/SOM → structure (5 Forces) → underserved wedge | Company • Direct peers • Adjacent threats • Customers | Market-entry NPV/payback, unit contribution, break-even timeline | Generic SWOT / Porter slide disconnected from the chosen option |

@@ -70,3 +70,11 @@ When permitted by competition rules *and* backed by a solid foundational "why", 
 ### 4-person role split & submission discipline
 - **Suggested 4-track split** (adjust to actual team strengths): (1) story flow & integration, (2) research & primary proof, (3) financial/data modeling (dedicated finance Q&A owner), (4) deck visual design & prototype.
 - **Submission buffer:** Aim to freeze and submit **a few minutes before the hard cutoff** (e.g., T–4 minutes on an 11:59 PM deadline) after completing the 6-point proofreading pass and `scripts/reconcile_deliverable.py`.
+## 12. Deck-polish, Single-Slide Mode & practice resources (v0.14.0)
+
+- **Single-Slide Mode:** When a user asks to upgrade or critique just one slide, skip the 10-section full-case report and deliver: (1) sharper action title, (2) recommended visual layout (respecting the **Quadrant Rule**: max 4 clean zones per dense slide), (3) one-line bottom takeaway, (4) matched layout from `references/slide-archetypes.md`, and (5) `Source: <Publisher> (<domain>), accessed <Mon YYYY>` caption check.
+- **Double synthesis & polish sweep:** Zero new data points on the final closing slide (`RRRN`: Recommendation, Reasons, Risks, Next steps), and zero `TODO`, `TBD`, `Lorem`, or unreplaced placeholders anywhere in the deck.
+- **Optional AI/visual workflow:** See `references/tools-and-data.md` for capability-aware guidance on Elicit AI, NotebookLM, Napkin AI, Flourish, Flaticon, and the Quadrant Rule (always gated by official competition AI rules).
+- **Practice mode directory:** In `PRACTICE` mode, point users to `references/practice-casebooks.md` (Unstop, Dare2Compete Archives, B-school case challenges, and 4 shared Drive folders covering Postgrad, Undergrad, International Casebooks, and `RCS GUESSTIMATE BOOK.pdf`—prep only, never live-case evidence).
+
+- **Red-team audit:** When reviewing a finished draft deck, apply `references/red-team-rubric.md` (prioritize the top 3–5 fixes; never nitpick taste).

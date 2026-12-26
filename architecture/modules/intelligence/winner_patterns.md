@@ -81,3 +81,23 @@ All entries below remain **CANDIDATE** (Evidence Level 3–4, self-reported or c
 ### Option-count resolution (unblocks WP-03)
 - **Comparison stage:** evaluate **three credible options** by default (including status quo/do-nothing when appropriate). Use **two options** only when the prompt is strictly binary.
 - **Recommendation stage:** commit to **1–2 Hero Solutions** (per WP-15) unless the brief explicitly mandates multi-vertical or phased coverage.
+
+
+## v0.12.0 conditional winner-pattern candidates (from SM-01)
+
+All entries below remain **CANDIDATE** (Evidence Level 3, derived from public briefing & open Research Library; no controlled benchmark runs yet). Source ID refers to `references/winner-research-register.md`.
+
+| ID | Candidate pattern | Origin source | Evidence level | Counter-evidence / boundary | Transfer test needed | Status |
+|---|---|---|---|---|---|---|
+| WP-20 | **Narrow-scope wedge:** in open-ended briefs, pick one defensible slice (e.g., 1 country pair, 1 company's FX exposure, 1 app) so a small team can out-research bigger ones. | SM-01 | 3 | Fails if the brief explicitly requires broad portfolio or multi-geography coverage. | Compare narrow vs. broad scope rubric scores on 3 open-ended past cases. | Candidate |
+| WP-21 | **Triangulate & explain the gap:** back every headline market size with **2 independent sources** and explicitly note why they differ (e.g., IBEF vs. Invest India). | SM-01 | 3 | Single authoritative government release may exist with no equivalent second source; label that explicitly. | Measure unsupported-claim and Q&A pushback count in blind review. | Candidate |
+| WP-22 | **Citation & primary-document hygiene:** start India cases with free official data (MOSPI, RBI, NITI Aayog, World Bank, IBEF); read primary treaties/circulars directly for policy cases; never cite unopened paywalled charts; label forecasts `est.` + forecaster; put `Source: <Publisher>, <Year>` under every chart. | SM-01 | 3 | Dense chart captions must stay concise on small slide limits (e.g., 1–3 sliders). | Audit citation-completeness error rate across 3 blind-reviewed decks. | Candidate |
+## v0.14.0 conditional winner-pattern candidates (deck craft, research & ideation)
+
+All entries below remain **CANDIDATE** (Evidence Level 4, practitioner/deck-corpus patterns; no controlled benchmark runs yet).
+
+| ID | Candidate pattern | Origin source | Evidence level | Counter-evidence / boundary | Transfer test needed | Status |
+|---|---|---|---|---|---|---|
+| WP-23 | **Outline-only storyboard flow & public Eliminated Solutions matrix:** verify slide action titles read as a coherent argument before designing slides, and display rejected options on an Impact vs. Feasibility 2×2 matrix (Quadrant Rule) to pre-empt Q&A. | Practitioner deck craft (v0.14.0) | 4 | Tight 1–3 slide screening rounds may lack space for a dedicated eliminated-solutions slide; fold into 1 compact quadrant or appendix. | Compare Q&A pushback & narrative-flow scores across 3 past cases. | Candidate |
+| WP-24 | **Foreshadowing, symmetric comparison, double synthesis & moneyshot metric:** preview deck structure up front, compare options on identical attributes, highlight the archetype's decisive metric, and keep the conclusion strictly to zero new facts (`RRRN`). | GCCH deck-corpus patterns & *Yale 2013* (original synthesis, v0.14.0) | 4 | Do **not** blindly copy "default to contrarian" or "100-slide target" heuristics; always respect the actual brief and slide cap. | Test blind-review clarity and judge comprehension on Executive Summary + closing slide. | Candidate |
+| WP-25 | **PDF-first, Initiating Coverage & industry one-pager orientation:** search `[topic] filetype:pdf` and `"initiating coverage report" [company] pdf` before blog articles, and build a 6-item sector cheat sheet (revenue, cost, segments, channels, KPIs, risks) before modelling. | Research practitioner heuristics & IIMA/IIMB/DTU overview format (v0.14.0) | 4 | Brokerage reports reflect sell-side opinions and cutoff dates; always check publication date and primary filings. | Audit source quality and time-to-orientation on 2 unfamiliar-sector cases. | Candidate |

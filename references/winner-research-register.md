@@ -94,3 +94,17 @@ Scope: web sources found in one research pass on how case competitions are judge
 - **"Companies already have a hypothesis in mind they want to confirm" / "Companies only evaluate employability, not solutions" (YT-06):** Unverified personal speculation. **Rejected.**
 - **"No empty space" as a universal rule (YT-03):** Over-packing hurts legibility on live slides and conflicts with YT-01/YT-06 screening guidance. **Reframed** as conditional format guidance (readable density on submission-only decks vs. progressive reveal on live slides).
 - **Hard-coded tool names (`ChatGPT-4o`, `Lovable`) and fixed 3/5-slide rules (YT-03/YT-06):** Tools age quickly and competition rules always override format presets. **Reframed** as capability options and illustrative presets.
+
+
+## Corroborated public briefing & open research-library batch (ingested 25 December 2026)
+
+| ID | Source / author | Competition / context | Verification status | Evidence level | Key attributed practices |
+|---|---|---|---|---|---|
+| SM-01 | *Shivam Meet: how the case-comp run was built* (public research briefing, 25 Dec 2026) + open **Research Library** (`https://shivam-research-library.vercel.app/`) | 16–18 organiser/society-corroborated national results (Feb 2022–Apr 2024: IIM-A Red Bricks, ISB Policy Odyssey, SRCC Case Conundrum '24 IOCL FX hedging, L'Oréal Sustainability Challenge Top 6 of 24,611, HDFC PayZapp IMT Ghaziabad, etc.) | Organiser & 180DC KMC announcements corroborate individual wins; **paid playbook not inspected** | 3 | Narrow-scope wedge (1 country pair + 50+ primary treaties, 1 company's FX risk, 1 app); India official data first (MOSPI, RBI, NITI Aayog, World Bank, IBEF); triangulate & explain the gap (IBEF vs. Invest India); fixed `Source: <Publisher>, <Year>` under every chart; never cite unopened paywalled charts (Statista/Gartner); label projections `est.`; primary interviews/mentors as differentiator |
+
+### Explicit limitations & excluded claims (SM-01)
+- **Paywalled material NOT inspected:** Shivam Meet's paid playbook (159–163 slides, annotated winning decks, 8-tab Excel workbook, 90 metrics) sits behind a paywall with redistribution restrictions and was **not** accessed or copied.
+- **Instagram NOT scraped:** `@meet_.shivam` reels/posts were not automatically fetched.
+- **Self-reported totals excluded:** The `"25+ wins"` headline and moving follower counts (`120K+`–`130K+`) are self-reported snapshots; only the 16–18 corroborated entries inform Evidence Level 3.
+- **Duplicate/ambiguous record noted:** ISB Policy Odyssey appears twice (Oct 2023 w/ Aadhar Bhat; Mar 2024 w/ Dhruv Kapoor, same theme and ₹50,000 prize)—may be one win recorded twice or two editions.
+- **Commercial bias noted:** His free Research Library and calendars act as a funnel to a paid playbook (₹499–₹1,000); all derived tactics remain **Candidate** pending controlled benchmark runs.
